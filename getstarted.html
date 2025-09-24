@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Get Started</title>
+        <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/pokemon-solid">
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Genshin Impact', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: indigo; 
+            color: #ffffff; 
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: darkslateblue; 
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-image: url('acheron.png'), url('blackswan.png');
+            background-size: 12% auto; 
+            background-repeat: no-repeat;
+            background-position: left, right;
+            background-position-y: top;
+        }
+        h1, h2, h3 {
+            text-align: center;
+        }
+        p {
+            text-align: justify;
+        }
+        .section {
+            margin-top: 40px;
+            padding: 20px;
+            border: 2px solid black; 
+            border-radius: 10px;
+        }
+        .section h2 {
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: black; 
+            color: #ffffff;
+        }
+        .element {
+            display: inline-block;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .rarity-images {
+            text-align: center; 
+        }
+        .return-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+        @font-face {
+    font-family: 'Genshin Impact';
+    src: url('zh-cn.ttf') format('truetype'); 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Honkai Star Rail</h1>
+        <p>Honkai: Star Rail is a new HoYoverse space fantasy RPG. Hop aboard the Astral Express and experience the galaxy's infinite wonders filled with adventure and thrills. Players will meet new companions across various worlds and maybe even run into some familiar faces.</p> <br>
+        <p>Star Rail is considered a gacha game with multiple characters that the user can play as. All of these playable characters follow a Path, they each use an Element, and they are all under a certain Rarity. Below are the examples of all these criteria.</p>
+        
+        <div class="section">
+            <h2>Paths in Honkai Star Rail</h2>
+            <table>
+                <tr>
+                    <th>Path</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                </tr>
+                <tr>
+                    <td>Destruction</td>
+                    <td>Those who follow the "Destruction" Path admire recklessness, anger, and destructive behavior.</td>
+                    <td><img src="Icon_Destruction.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Hunt</td>
+                    <td>Those who follow the "Hunt" Path admire determination, ruthlessness, and tenacious behavior.</td>
+                    <td><img src="Icon_The_Hunt.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Harmony</td>
+                    <td>Those who follow the "Harmony" Path admire understanding, support, and cooperative behavior.</td>
+                    <td><img src="Icon_Harmony.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Preservation</td>
+                    <td>Those who follow the "Preservation" Path admire patience, sacrifice, and defensive behavior.</td>
+                    <td><img src="Icon_Preservation.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Abundance</td>
+                    <td>Those who follow the "Abundance" Path admire selflessness, altruism, and healing behavior.</td>
+                    <td><img src="Icon_Abundance.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Erudition</td>
+                    <td>Those who follow the "Erudition" Path admire thinking, logic, and strategic behavior.</td>
+                    <td><img src="Icon_Erudition.png" width="50"></td>
+                </tr>
+                <tr>
+                    <td>Nihility</td>
+                    <td>Those who follow the "Nihility" Path admire laziness, exhaustion, and meaningless behavior.</td>
+                    <td><img src="Icon_Nihility.png" width="50"></td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="section">
+            <h2>Character Rarities</h2>
+            <div class="rarity-images">
+                <div class="element"><img src="Icon_5_Stars.png" alt="Rarity 1" width="50"><br>5*</div>
+                <div class="element"><img src="Icon_4_Stars.png" alt="Rarity 2" width="50"><br>4*</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Elements</h2>
+            <div class="rarity-images">
+                <div class="element"><img src="Type_Fire.png" width="30"><br>Fire</div>
+                <div class="element"><img src="Type_Wind.png" width="30"><br>Wind</div>
+                <div class="element"><img src="Type_Lightning.png" width="30"><br>Lightning</div>
+                <div class="element"><img src="Type_Ice.png" width="30"><br>Ice</div>
+                <div class="element"><img src="Type_Quantum.png" width="30"><br>Quantum</div>
+                <div class="element"><img src="Type_Imaginary.png" width="30"><br>Imaginary</div>
+                <div class="element"><img src="Type_Physical.png" width="30"><br>Physical</div>
+            </div>
+        </div>
+
+        <div class="return-btn">
+            <a href="index.html" class="btn btn-secondary">Return to Homepage</a>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
